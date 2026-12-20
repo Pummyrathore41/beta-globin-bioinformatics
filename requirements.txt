@@ -1,0 +1,10 @@
+# Python packages for this project (versions tested on Python 3.11, 2026-11-26).
+# Install with:  python -m pip install -r requirements.txt
+# MAFFT is a separate program, not a Python package: brew install mafft
+biopython==1.88
+pandas==3.1.1
+matplotlib==3.11.2
+numpy==2.4.6
+streamlit==1.67.0
+requests==2.34.2
+pytest==9.2.0
